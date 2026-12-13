@@ -206,8 +206,8 @@ def result_animation(grip: float, cluster: int) -> None:
 @st.cache_resource
 def load_models():
     artifact = joblib.load("famd_kmeans_model.pkl")      # dict: famd, kmeans, ...
-    model0 = joblib.load("cluster0_gripforce_best_model_SVR.joblib")
-    model1 = joblib.load("cluster1_gripforce_best_model_SVR.joblib")
+    model0 = joblib.load("cluster0_gripforce_best_model.joblib")
+    model1 = joblib.load("cluster1_gripforce_best_model.joblib")
     return artifact, model0, model1
 
 
